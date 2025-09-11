@@ -26,6 +26,9 @@ Additionally, the particles using this texture need to have their texture tiling
 
 <img width="554" height="109" alt="image" src="https://github.com/user-attachments/assets/ab18f193-7c47-4402-ab3d-c4e70e4727cc" />
 
+## Shared Textures
+If you need the same texture multiple times but with different parameters (i.e. repeat/flip), use shared textures instead. That way the texture data itself is only stored once and referenced by each texture that needs it.
+
 
 
 
